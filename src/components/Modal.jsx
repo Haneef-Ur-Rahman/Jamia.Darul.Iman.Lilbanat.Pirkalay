@@ -1,11 +1,29 @@
-import { useEffect } from 'react'
+import { useState, useEffect } from 'react'
 
-export default function Modal({ isOpen, onClose, children }) {
+export default function Modal({ isOpen, onClose, delay = 0, children }) {
+    const [showDelayed, setShowDelayed] = useState(delay === 0)
+
+    useEffect(() => {
+        if (!isOpen) {
+            setShowDelayed(delay === 0)
+            return
+        }
+
+        if (delay > 0) {
+            const timer = setTimeout(() => {
+                setShowDelayed(true)
+            }, delay)
+            return () => clearTimeout(timer)
+        }
+    }, [isOpen, delay])
+
+    const isVisible = isOpen && showDelayed
+
     useEffect(() => {
         const handleEsc = (e) => {
             if (e.key === 'Escape') onClose()
         }
-        if (isOpen) {
+        if (isVisible) {
             document.addEventListener('keydown', handleEsc)
             document.body.style.overflow = 'hidden'
         }
@@ -13,9 +31,9 @@ export default function Modal({ isOpen, onClose, children }) {
             document.removeEventListener('keydown', handleEsc)
             document.body.style.overflow = 'unset'
         }
-    }, [isOpen, onClose])
+    }, [isVisible, onClose])
 
-    if (!isOpen) return null
+    if (!isVisible) return null
 
     return (
         <div
