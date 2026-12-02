@@ -6,6 +6,7 @@
 [![Google Sheets](https://img.shields.io/badge/Backend-Google_Sheets-34A853?logo=googlesheets)](https://sheets.google.com/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+> **Official Live Portal:** [https://jamia-darul-iman-lilbanat-pirkalay.vercel.app/](https://jamia-darul-iman-lilbanat-pirkalay.vercel.app/)
 > Official website of **Jamia Darul Iman Lilbanaat, Pirkalay, Peshawar**  
 > A complete portal for student results, announcements, and madrasa information
 
