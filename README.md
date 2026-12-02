@@ -1,5 +1,6 @@
 # 🕌 Jamia Darul Iman Lilbanaat, Pirkalay, Peshawar - Website 
 
+[![Live Website](https://img.shields.io/badge/Live_Website-Visit_Portal-800000?style=for-the-badge&logo=vercel)](https://jamia-darul-iman-lilbanat-pirkalay.vercel.app/)
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.x-06B6D4?logo=tailwindcss)](https://tailwindcss.com/)
 [![Google Sheets](https://img.shields.io/badge/Backend-Google_Sheets-34A853?logo=googlesheets)](https://sheets.google.com/)
